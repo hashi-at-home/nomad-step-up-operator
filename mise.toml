@@ -1,7 +1,7 @@
 [tools]
 go = "1.27.5"
 pack = "0.41.0"
-prek = "0.6.1"
+prek = "0.6.2"
 
 [tasks.test]
 description = "Run unit tests"
